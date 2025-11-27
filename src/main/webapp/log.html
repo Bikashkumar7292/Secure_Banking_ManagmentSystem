@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SecureBank | Login</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: #e7f0ff;
+    }
+
+    /* Navbar */
+    .navbar {
+        width: 100%;
+        background: #073f93;
+        padding: 15px 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: white;
+    }
+
+    .navbar .logo {
+        font-size: 26px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .navbar a {
+        text-decoration: none;
+        color: white;
+        margin-left: 25px;
+        font-size: 16px;
+    }
+
+    /* Main Section */
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 80px 120px;
+    }
+
+    .left-title {
+        font-size: 40px;
+        font-weight: bold;
+        color: #0b2e72;
+    }
+
+    .left-subtitle {
+        font-size: 18px;
+        margin-top: 10px;
+        color: #2f3a56;
+        width: 360px;
+    }
+
+    .learn-btn {
+        margin-top: 25px;
+        background: #0b3b8f;
+        color: white;
+        padding: 12px 22px;
+        border-radius: 6px;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    /* Login Card */
+    .login-card {
+        width: 380px;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    }
+
+    .login-card h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #0b2e72;
+    }
+
+    .login-card label {
+        font-size: 14px;
+        font-weight: bold;
+        color: #0b2e72;
+    }
+
+    .login-card input {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 6px;
+        border: 1px solid #c5c5c5;
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+
+    .login-btn {
+        width: 100%;
+        padding: 12px;
+        background: #0d47a1;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    .login-card .links {
+        margin-top: 15px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .links a {
+        text-decoration: none;
+        color: #0d47a1;
+        font-weight: bold;
+    }
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">💳 SecureBank</div>
+
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Support</a>
+    </div>
+</div>
+
+<!-- Main Section -->
+<div class="container">
+
+    <!-- Left Content -->
+    <div class="left">
+        <div class="left-title">Welcome to SecureBank</div>
+        <div class="left-subtitle">
+            Manage your money safely and securely — anytime, anywhere.
+        </div>
+        <button class="learn-btn">Learn More</button>
+    </div>
+
+    <!-- Login Card -->
+    <div class="login-card">
+        <h2>Login to Your Account</h2>
+
+        <form action="clogin" method="post">
+            <label>Username</label>
+            <input type="text" name="uname" placeholder="Enter username" required>
+
+            <label>Password</label>
+            <input type="password" name="upassword" placeholder="Enter password" required>
+
+            <button class="login-btn" type="submit">Login</button>
+        </form>
+
+        <div class="links">
+            <a href="#">Forgot Password?</a><br><br>
+            Don’t have an account? <a href="register.html">Register</a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

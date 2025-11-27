@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Send Money</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #e7f0ff;
+        font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+        width: 100%;
+        background: #073f93;
+        padding: 14px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: white;
+    }
+
+    .logo {
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    .menu a {
+        color: white;
+        text-decoration: none;
+        margin-left: 22px;
+        padding: 8px 14px;
+        border-radius: 6px;
+        font-size: 15px;
+        transition: 0.25s ease-in-out;
+    }
+
+    .menu a:hover { background: rgba(255, 255, 255, 0.25); }
+
+    .active {
+        background: #ffcc00;
+        color: black !important;
+        font-weight: bold;
+    }
+
+    .logout-btn {
+        background: #ffcc00;
+        padding: 8px 18px;
+        color: black;
+        border-radius: 6px;
+        font-weight: bold;
+    }
+
+    /* Center Card */
+    .container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+    }
+
+    .card {
+        width: 420px;
+        background: white;
+        padding: 30px;
+        border-radius: 16px;
+        box-shadow: 0px 4px 25px rgba(0,0,0,0.15);
+        animation: fadeIn 0.4s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .card h2 {
+        text-align: center;
+        color: #073f93;
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+    label {
+        margin-top: 12px;
+        font-size: 14px;
+        display: block;
+    }
+
+    input {
+        width: 100%;
+        padding: 12px;
+        margin-top: 6px;
+        border: 1px solid #b3c7f7;
+        border-radius: 8px;
+        font-size: 15px;
+        transition: 0.3s;
+    }
+
+    input:focus {
+        outline: none;
+        border-color: #073f93;
+        box-shadow: 0px 0px 6px rgba(7,63,147,0.3);
+    }
+
+    button {
+        width: 100%;
+        margin-top: 22px;
+        background: #0b63f3;
+        color: white;
+        padding: 12px;
+        border: none;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.25s;
+    }
+
+    button:hover {
+        background: #094ec2;
+    }
+
+    .back-link {
+        display: block;
+        text-align: center;
+        margin-top: 18px;
+        text-decoration: none;
+        color: #073f93;
+        font-weight: bold;
+        transition: 0.2s;
+    }
+
+    .back-link:hover {
+        color: #021f52;
+        text-decoration: underline;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">💳 SecureBank</div>
+
+    <div class="menu">
+        <a href="dashbord.jsp">Dashboard</a>
+        <a href="view.jsp">Transactions</a>
+        <a href="viewProfile.jsp">Profile</a>
+        <a href="SendMoney.jsp" class="active">Send Money</a>
+        <a href="#">Apply Loan</a>
+        <a class="logout-btn" href="logout">Logout</a>
+    </div>
+</div>
+
+
+<!-- Form Card -->
+<div class="container">
+    <div class="card">
+        <h2>Send Money</h2>
+
+        <form action="trans" method="post">
+
+            <label>Recipient Account Number / Mobile</label>
+            <input type="text" name="racc" placeholder="Enter account or mobile number" required>
+
+            <label>Amount (₹)</label>
+            <input type="number" name="amt" placeholder="Enter amount" required>
+
+            <label>Description (optional)</label>
+            <input type="text" name="desc" placeholder="Purpose of transfer">
+
+            <button type="submit">Send Money</button>
+
+            <a class="back-link" href="dashbord.jsp">← Back to Dashboard</a>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
